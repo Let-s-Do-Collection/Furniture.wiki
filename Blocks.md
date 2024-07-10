@@ -129,7 +129,7 @@ _(its actually a farmland block)_
 ---
 
 ## Decorative Elements
-Simply to make your builds even more beautiful! Does not include all available elements - there are a few more!
+Simply to make your builds even more beautiful! Does not include all available elements - there are a few more! Some of them still have some unique functions or are expandable. 
 
 <div style="display: flex; justify-content: center; align-items: center;">
   <img src="https://github.com/satisfyu/NeverEnoughFurniture/blob/main/wiki_files/blocks/stone_bricks_chimney.png" alt="Decorative Elements" width="150" height="150" style="margin: 10px;">
