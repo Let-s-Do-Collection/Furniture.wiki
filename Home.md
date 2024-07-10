@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/satisfyu/NeverEnoughFurniture/blob/main/logo.png" alt="display" width="500"/>
+  <img src="https://github.com/satisfyu/NeverEnoughFurniture/blob/main/wiki_files/logo.png" alt="display" width="500"/>
 </div>
 
 ---
