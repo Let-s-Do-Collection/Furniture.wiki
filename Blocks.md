@@ -118,7 +118,9 @@ Shift right-click to remove an item
 ---
 
 ## Planter
-Plant your crops and give them a little boost.
+Plant your crops and give them a little boost. 
+
+_(its actually a farmland block)_
 
 <p align="center">
   <img src="https://github.com/satisfyu/NeverEnoughFurniture/blob/main/wiki_files/blocks/wooden_planter.png" alt="Display Case" width="150" height="150">
