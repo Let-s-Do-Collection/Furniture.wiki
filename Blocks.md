@@ -35,7 +35,7 @@ Right-click to sit.
 
 ## Pouffe
 "a cushioned footstool or low seat with no back."  
-Source: Dictionary
+_Source: Dictionary_
 
 Right-click to sit.
 
