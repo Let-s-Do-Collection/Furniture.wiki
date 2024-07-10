@@ -1,8 +1,8 @@
 ### Blocks
-  - [Sofa](#Sofa)
+  - [Sofa](#sofa)
   - [Bench](#bench)
   - [Office Chair](#office-chair)
-  - [Footstool](#footstool)
+  - [Pouffe](#pouffe)
   - [Shutters](#shutters)
   - [Base Cabinet](#base-cabinet)
   - [Lamp](#lamp)
@@ -10,4 +10,5 @@
   - [Desk](#desk)
   - [Dresser](#dresser)
   - [Display Case](#display-case)
+  - [Planter](#planter)
   - [Decorative Elements](#decorative-elements)
