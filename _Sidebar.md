@@ -12,3 +12,6 @@
   - [Display Case](blocks#display-case)
   - [Planter](blocks#planter)
   - [Decorative Elements](blocks#decorative-elements)
+### Items
+  - [Fish Tank](items#fish-tank)
+  - [Bin](items#bin)
