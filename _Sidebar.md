@@ -15,3 +15,5 @@
 ### Items
   - [Fish Tank](items#fish-tank)
   - [Bin](items#bin)
+### Misc
+  - [Pells](misc#pells)
