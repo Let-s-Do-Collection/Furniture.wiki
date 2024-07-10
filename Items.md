@@ -13,7 +13,7 @@ The fish are animated and super cute!
 
 ---
 
-## Decorative Elements
+## Garbage
 Everyone collects something they no longer need at some point. Or receives gifts that aren't so great after all. The Bin is perfect for this!
 
 Hold the item in your main hand and perform a gentle right-click while targeting the Bin, and the item will be deleted. Irrevocably. It's gone. Forever.
