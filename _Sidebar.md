@@ -1,5 +1,5 @@
 ### Blocks
-  - [Sofa](#sofa)
+  - [Sofa](#Sofa)
   - [Bench](#bench)
   - [Office Chair](#office-chair)
   - [Footstool](#footstool)
